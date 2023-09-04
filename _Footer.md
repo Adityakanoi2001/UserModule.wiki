@@ -2,4 +2,4 @@
 
 * Aditya Sunit Kanoi 
 * Banglore - Hindustan
-* Linkdin Profile - [https://www.linkedin.com/in/ask2001/](Linkdin - ASK)
+[https://www.linkedin.com/in/ask2001/](Linkdin - ASK)
